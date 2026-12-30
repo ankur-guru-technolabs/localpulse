@@ -1,0 +1,413 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile — LocalPulse Rajkot</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#9B2F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C2410C',
+        'light-on-primary-container': '#FFECE7',
+        'light-secondary': '#924A31',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA182',
+        'light-on-secondary-container': '#78351E',
+        'light-tertiary': '#0051AF',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E0ECFF',
+        'light-on-tertiary-container': '#002E69',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#261814',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#EED5CD',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FFE9E3',
+        'light-surface-container-high': '#FCE3DB',
+        'light-surface-container-highest': '#F7DDD6',
+        'light-on-surface': '#261814',
+        'light-surface-variant': '#FFDBD0',
+        'light-on-surface-variant': '#59413A',
+        'light-outline': '#8D7168',
+        'light-outline-variant': '#E1BFB5',
+        'light-inverse-surface': '#3C2D28',
+        'light-inverse-on-surface': '#FFEDE8',
+        'light-inverse-primary': '#FFB59D',
+        'dark-primary': '#FFB59D',
+        'dark-on-primary': '#5D1800',
+        'dark-primary-container': '#C2410C',
+        'dark-on-primary-container': '#FFECE7',
+        'dark-secondary': '#FFB59D',
+        'dark-on-secondary': '#581E08',
+        'dark-secondary-container': '#75331C',
+        'dark-on-secondary-container': '#FA9E7F',
+        'dark-tertiary': '#ADC6FF',
+        'dark-on-tertiary': '#002E69',
+        'dark-tertiary-container': '#004494',
+        'dark-on-tertiary-container': '#D8E2FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D100C',
+        'dark-on-background': '#F7DDD6',
+        'dark-surface': '#1D100C',
+        'dark-surface-dim': '#1D100C',
+        'dark-surface-bright': '#463631',
+        'dark-surface-container-lowest': '#170B08',
+        'dark-surface-container-low': '#261814',
+        'dark-surface-container': '#2A1C18',
+        'dark-surface-container-high': '#352722',
+        'dark-surface-container-highest': '#41312C',
+        'dark-on-surface': '#F7DDD6',
+        'dark-surface-variant': '#59413A',
+        'dark-on-surface-variant': '#E1BFB5',
+        'dark-outline': '#A88A81',
+        'dark-outline-variant': '#59413A',
+        'dark-inverse-surface': '#F7DDD6',
+        'dark-inverse-on-surface': '#3C2D28',
+        'dark-inverse-primary': '#AC3400',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; } html, body { overflow-x: hidden; } img, video { max-width: 100%; height: auto; } @media (max-width: 640px) { .text-display-lg { font-size: 2.25rem !important; line-height: 2.5rem !important; } .text-headline-lg { font-size: 1.5rem !important; line-height: 2rem !important; } .text-headline-md { font-size: 1.25rem !important; line-height: 1.75rem !important; } header form, header form input { min-width: 0 !important; width: 100%; } header form { flex-basis: 100% !important; max-width: 100% !important; } header form > div, main, main > *, main section, main form { min-width: 0 !important; max-width: 100%; } header form { flex-wrap: wrap; } header form > div:nth-child(2) { min-width: 150px !important; flex: 1 1 150px !important; } header form > button { margin: 0 0.25rem 0.25rem !important; } header > div > a, header nav { flex-shrink: 0; } }</style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased flex flex-col" data-stitch-vh="min-h-screen===min-h-screen">
+
+  <!-- Shared Sticky Top Bar (Shell Parity) -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant shadow-sm">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-sm flex flex-wrap lg:flex-nowrap items-center justify-between gap-gutter-md">
+      <a href="../home_discovery/code.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-DEFAULT">
+        <span class="w-9 h-9 rounded-DEFAULT bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">pulse_alert</span>
+        </span>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">LocalPulse</span>
+          <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Verified Local Directory</span>
+        </div>
+      </a>
+
+      <form class="flex-1 max-w-2xl flex items-center rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low focus-within:border-light-primary focus-within:bg-light-surface-container-lowest transition-colors duration-state-change">
+        <div class="relative flex items-center border-r border-light-outline-variant shrink-0">
+          <span class="material-symbols-outlined text-[18px] text-light-primary ml-3 pointer-events-none" aria-hidden="true">location_on</span>
+          <select aria-label="Select city" class="bg-transparent border-0 py-gutter-sm pl-1.5 pr-7 font-body text-label-lg text-light-on-surface focus:ring-0 cursor-pointer">
+            <option selected>Rajkot</option>
+            <option>Ahmedabad</option>
+            <option>Surat</option>
+            <option>Vadodara</option>
+          </select>
+        </div>
+        <div class="relative flex-1 flex items-center">
+          <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant ml-3 pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search plumbers, clinics, cafes, gyms..." aria-label="Search local businesses" class="w-full bg-transparent border-0 py-gutter-sm px-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:ring-0">
+        </div>
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="m-1 px-gutter-md py-gutter-sm rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+          <span class="font-body text-label-lg" data-design-text-token="label-lg">Search</span>
+        </button>
+      </form>
+
+      <nav class="flex items-center gap-gutter-sm shrink-0" aria-label="Account and business actions">
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-[40px] rounded-DEFAULT bg-light-surface-container-lowest text-light-primary border border-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">storefront</span>
+          <span class="font-body text-label-lg" data-design-text-token="label-lg">List Your Business</span>
+        </button>
+        <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-[40px] rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface">
+          <span class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-body text-label-sm">AM</span>
+          <span class="font-body text-label-lg" data-design-text-token="label-lg">Aarav</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-lg">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- Left Profile Identity & Account Summary -->
+      <aside class="lg:col-span-4 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-16 h-16 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-headline-md shrink-0">AM</div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Aarav Mehta</h1>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kalawad Road, Rajkot · Member since 2024</p>
+            <span class="self-start inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container">
+              <span class="material-symbols-outlined text-[13px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+              <span class="font-body text-label-sm" data-design-text-token="label-sm">Verified Reviewer</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-sm py-gutter-md border-y border-light-outline-variant text-center tabular-nums">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">4</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Saved</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">3</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Inquiries</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">7</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Reviews</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between text-body-sm">
+            <span class="text-light-on-surface-variant" data-design-text-token="body-sm">Mobile</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums">+91 98250 11204</span>
+          </div>
+          <div class="flex items-center justify-between text-body-sm">
+            <span class="text-light-on-surface-variant" data-design-text-token="body-sm">Default City</span>
+            <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Rajkot, Gujarat</span>
+          </div>
+        </div>
+
+        <button type="button" class="w-full py-gutter-sm rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-body text-label-lg hover:border-light-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Edit Profile Details</span>
+        </button>
+      </aside>
+
+      <!-- Right Main Activity Column -->
+      <section class="lg:col-span-8 flex flex-col gap-gutter-lg">
+        <!-- Section Tabs -->
+        <div class="flex flex-wrap items-center gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm" role="tablist" aria-label="Profile sections">
+          <button id="ptab-saved" type="button" role="tab" aria-selected="true" onclick="switchProfileTab(&#39;saved&#39;)" class="px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Saved Businesses (4)</span>
+          </button>
+          <button id="ptab-inquiries" type="button" role="tab" aria-selected="false" onclick="switchProfileTab(&#39;inquiries&#39;)" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary font-body text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Recent Inquiries (3)</span>
+          </button>
+          <button id="ptab-reviews" type="button" role="tab" aria-selected="false" onclick="switchProfileTab(&#39;reviews&#39;)" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary font-body text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">My Reviews (2)</span>
+          </button>
+        </div>
+
+        <!-- Tab 1: Saved Businesses -->
+        <div id="ppanel-saved" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <img src="images/image_1.png" alt="Patel Plumbing &amp; Sanitary" class="w-full h-36 object-cover">
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Patel Plumbing &amp; Sanitary</h2>
+                <span class="px-1.5 py-0.5 rounded-sm bg-success text-on-success font-body text-label-sm tabular-nums">4.8 ★</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kalawad Road · Open 24 Hours</p>
+              <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                <button type="button" class="flex-1 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-body text-label-md">Call Now</button>
+                <button type="button" class="flex-1 py-1.5 rounded-DEFAULT bg-success text-on-success font-body text-label-md">WhatsApp</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <img src="images/image_2.png" alt="Shreeji Dental Care" class="w-full h-36 object-cover">
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Shreeji Dental Care</h2>
+                <span class="px-1.5 py-0.5 rounded-sm bg-success text-on-success font-body text-label-sm tabular-nums">4.9 ★</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">150 Ft Ring Road · Open until 9:00 PM</p>
+              <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                <button type="button" class="flex-1 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-body text-label-md">Call Now</button>
+                <button type="button" class="flex-1 py-1.5 rounded-DEFAULT bg-success text-on-success font-body text-label-md">WhatsApp</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <img src="images/image_3.png" alt="Saffron Brews Cafe" class="w-full h-36 object-cover">
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Saffron Brews Cafe</h2>
+                <span class="px-1.5 py-0.5 rounded-sm bg-success text-on-success font-body text-label-sm tabular-nums">4.7 ★</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">University Road · Open until 11:30 PM</p>
+              <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                <button type="button" class="flex-1 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-body text-label-md">Directions</button>
+                <button type="button" class="flex-1 py-1.5 rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-body text-label-md">View Menu</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <img src="images/image_4.png" alt="IronCore Fitness Studio" class="w-full h-36 object-cover">
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">IronCore Fitness Studio</h2>
+                <span class="px-1.5 py-0.5 rounded-sm bg-success text-on-success font-body text-label-sm tabular-nums">4.8 ★</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Yagnik Road · ₹1,800 / mo</p>
+              <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                <button type="button" class="flex-1 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-body text-label-md">Book Trial</button>
+                <button type="button" class="flex-1 py-1.5 rounded-DEFAULT bg-success text-on-success font-body text-label-md">WhatsApp</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Tab 2: Recent Inquiries (hidden by default) -->
+        <div id="ppanel-inquiries" hidden class="flex flex-col gap-gutter-md">
+          <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Patel Plumbing &amp; Sanitary</h2>
+                <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm" data-design-text-token="label-sm">Replied in 6 mins</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Flush Tank Repair (₹549) · Sent Dec 28, 2026</p>
+            </div>
+            <button type="button" class="px-gutter-md py-gutter-sm rounded-DEFAULT bg-success text-on-success font-body text-label-md">Open WhatsApp</button>
+          </article>
+
+          <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Saurashtra Pipe &amp; Hydro Works</h2>
+                <span class="px-2 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-body text-label-sm" data-design-text-token="label-sm">Quote Received</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Solar Water Heater Check · Sent Dec 21, 2026</p>
+            </div>
+            <button type="button" class="px-gutter-md py-gutter-sm rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-body text-label-md">View Quote</button>
+          </article>
+        </div>
+
+        <!-- Tab 3: My Reviews (hidden by default) -->
+        <div id="ppanel-reviews" hidden class="flex flex-col gap-gutter-md">
+          <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Patel Plumbing &amp; Sanitary</h2>
+              <span class="px-2 py-0.5 rounded-sm bg-success text-on-success font-body text-label-sm tabular-nums">5.0 ★</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Arrived within 25 minutes on Kalawad Road and fixed our concealed flush tank at the exact listed ₹549 rate.</p>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Posted Dec 29, 2026 · Verified Visit</span>
+          </article>
+
+          <article class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Saffron Brews Cafe</h2>
+              <span class="px-2 py-0.5 rounded-sm bg-success text-on-success font-body text-label-sm tabular-nums">4.5 ★</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Great pour-over coffee and quiet power-outlet seating near University Road.</p>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Posted Dec 14, 2026 · Verified Visit</span>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Shared Footer (Shell Parity) -->
+  <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant mt-gutter-xl">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">LocalPulse</span>
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">· Rajkot Local Search &amp; Business Directory</span>
+      </div>
+      <div class="flex items-center gap-gutter-lg font-body text-body-sm text-light-on-surface-variant">
+        <a href="#about" class="hover:text-light-primary">About</a>
+        <a href="#list-business" class="hover:text-light-primary">List Your Business</a>
+        <a href="#verification" class="hover:text-light-primary">Verification Policy</a>
+        <a href="#support" class="hover:text-light-primary">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function switchProfileTab(tab) {
+      const tabs = ['saved', 'inquiries', 'reviews'];
+      tabs.forEach(t => {
+        const btn = document.getElementById('ptab-' + t);
+        const panel = document.getElementById('ppanel-' + t);
+        const active = t === tab;
+        if (panel) panel.hidden = !active;
+        if (btn) {
+          btn.setAttribute('aria-selected', active);
+          btn.className = active
+            ? 'px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change'
+            : 'px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary font-body text-label-lg transition-colors duration-state-change';
+        }
+      });
+    }
+  </script>
+
+
+</body></html>

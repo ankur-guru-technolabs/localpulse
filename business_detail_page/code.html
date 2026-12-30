@@ -1,0 +1,512 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patel Plumbing &amp; Sanitary — LocalPulse Rajkot</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#9B2F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C2410C',
+        'light-on-primary-container': '#FFECE7',
+        'light-secondary': '#924A31',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA182',
+        'light-on-secondary-container': '#78351E',
+        'light-tertiary': '#0051AF',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E0ECFF',
+        'light-on-tertiary-container': '#002E69',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#261814',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#EED5CD',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FFE9E3',
+        'light-surface-container-high': '#FCE3DB',
+        'light-surface-container-highest': '#F7DDD6',
+        'light-on-surface': '#261814',
+        'light-surface-variant': '#FFDBD0',
+        'light-on-surface-variant': '#59413A',
+        'light-outline': '#8D7168',
+        'light-outline-variant': '#E1BFB5',
+        'light-inverse-surface': '#3C2D28',
+        'light-inverse-on-surface': '#FFEDE8',
+        'light-inverse-primary': '#FFB59D',
+        'dark-primary': '#FFB59D',
+        'dark-on-primary': '#5D1800',
+        'dark-primary-container': '#C2410C',
+        'dark-on-primary-container': '#FFECE7',
+        'dark-secondary': '#FFB59D',
+        'dark-on-secondary': '#581E08',
+        'dark-secondary-container': '#75331C',
+        'dark-on-secondary-container': '#FA9E7F',
+        'dark-tertiary': '#ADC6FF',
+        'dark-on-tertiary': '#002E69',
+        'dark-tertiary-container': '#004494',
+        'dark-on-tertiary-container': '#D8E2FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D100C',
+        'dark-on-background': '#F7DDD6',
+        'dark-surface': '#1D100C',
+        'dark-surface-dim': '#1D100C',
+        'dark-surface-bright': '#463631',
+        'dark-surface-container-lowest': '#170B08',
+        'dark-surface-container-low': '#261814',
+        'dark-surface-container': '#2A1C18',
+        'dark-surface-container-high': '#352722',
+        'dark-surface-container-highest': '#41312C',
+        'dark-on-surface': '#F7DDD6',
+        'dark-surface-variant': '#59413A',
+        'dark-on-surface-variant': '#E1BFB5',
+        'dark-outline': '#A88A81',
+        'dark-outline-variant': '#59413A',
+        'dark-inverse-surface': '#F7DDD6',
+        'dark-inverse-on-surface': '#3C2D28',
+        'dark-inverse-primary': '#AC3400',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; } html, body { overflow-x: hidden; } img, video { max-width: 100%; height: auto; } @media (max-width: 640px) { .text-display-lg { font-size: 2.25rem !important; line-height: 2.5rem !important; } .text-headline-lg { font-size: 1.5rem !important; line-height: 2rem !important; } .text-headline-md { font-size: 1.25rem !important; line-height: 1.75rem !important; } header form, header form input { min-width: 0 !important; width: 100%; } header form { flex-basis: 100% !important; max-width: 100% !important; } header form > div, main, main > *, main section, main form { min-width: 0 !important; max-width: 100%; } header form { flex-wrap: wrap; } header form > div:nth-child(2) { min-width: 150px !important; flex: 1 1 150px !important; } header form > button { margin: 0 0.25rem 0.25rem !important; } header > div > a, header nav { flex-shrink: 0; } }</style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased flex flex-col" data-stitch-vh="min-h-screen===min-h-screen">
+
+  <!-- Shared Sticky Top Bar -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant shadow-sm">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-sm flex flex-wrap lg:flex-nowrap items-center justify-between gap-gutter-md">
+      <a href="../home_discovery/code.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-DEFAULT">
+        <span class="w-9 h-9 rounded-DEFAULT bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">pulse_alert</span>
+        </span>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">LocalPulse</span>
+          <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Verified Local Directory</span>
+        </div>
+      </a>
+
+      <form class="flex-1 max-w-2xl flex items-center rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low focus-within:border-light-primary focus-within:bg-light-surface-container-lowest transition-colors duration-state-change">
+        <div class="relative flex items-center border-r border-light-outline-variant shrink-0">
+          <span class="material-symbols-outlined text-[18px] text-light-primary ml-3 pointer-events-none" aria-hidden="true">location_on</span>
+          <select aria-label="Select city" class="bg-transparent border-0 py-gutter-sm pl-1.5 pr-7 font-body text-label-lg text-light-on-surface focus:ring-0 cursor-pointer">
+            <option selected>Rajkot</option>
+            <option>Ahmedabad</option>
+            <option>Surat</option>
+            <option>Vadodara</option>
+          </select>
+        </div>
+        <div class="relative flex-1 flex items-center">
+          <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant ml-3 pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search plumbers, clinics, cafes, gyms..." aria-label="Search local businesses" class="w-full bg-transparent border-0 py-gutter-sm px-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:ring-0">
+        </div>
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="m-1 px-gutter-md py-gutter-sm rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+          <span class="font-body text-label-lg" data-design-text-token="label-lg">Search</span>
+        </button>
+      </form>
+
+      <nav class="flex items-center gap-gutter-sm shrink-0" aria-label="Account and business actions">
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-[40px] rounded-DEFAULT bg-light-surface-container-lowest text-light-primary border border-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">storefront</span>
+          <span class="font-body text-label-lg" data-design-text-token="label-lg">List Your Business</span>
+        </button>
+        <button type="button" onclick="location.href=&#39;../sign_up_login/code.html&#39;" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm min-h-[40px] rounded-DEFAULT text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="font-body text-label-lg" data-design-text-token="label-lg">Login</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-lg">
+    <!-- Breadcrumb -->
+    <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-body text-body-sm text-light-on-surface-variant mb-gutter-md">
+      <a href="../home_discovery/code.html" class="hover:text-light-primary">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="../home_discovery/code.html" class="hover:text-light-primary">Rajkot</a>
+      <span aria-hidden="true">/</span>
+      <a href="#plumbers" class="hover:text-light-primary">Plumbers</a>
+      <span aria-hidden="true">/</span>
+      <span class="text-light-on-surface font-semibold">Patel Plumbing &amp; Sanitary</span>
+    </nav>
+
+    <!-- Photo Gallery -->
+    <section aria-label="Business photos" class="grid grid-cols-1 md:grid-cols-12 gap-gutter-sm mb-gutter-lg">
+      <div class="md:col-span-7">
+        <img src="images/image_1.png" alt="Patel Plumbing technician inspecting brass fittings" class="w-full h-56 md:h-80 object-cover rounded-md border border-light-outline-variant">
+      </div>
+      <div class="md:col-span-5 grid grid-cols-2 gap-gutter-sm">
+        <img src="images/image_2.png" alt="Completed bathroom and home plumbing" class="w-full h-28 sm:h-[156px] object-cover rounded-md border border-light-outline-variant">
+        <img src="images/image_3.png" alt="Pipe and appliance installation" class="w-full h-28 sm:h-[156px] object-cover rounded-md border border-light-outline-variant">
+        <img src="images/image_4.png" alt="Kalawad Road storefront" class="w-full h-28 sm:h-[156px] object-cover rounded-md border border-light-outline-variant">
+        <div class="relative rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-high flex items-center justify-center">
+          <img src="images/image_1.png" alt="More work photos" class="w-full h-28 sm:h-[156px] object-cover opacity-50">
+          <span class="absolute px-gutter-md py-gutter-xs rounded-full bg-light-inverse-surface text-light-inverse-on-surface font-body text-label-md" data-design-text-token="label-md">+14 Photos</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main 2-Column Detail + Sticky Action Card -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- Left Column (8 cols) -->
+      <div class="lg:col-span-8 flex flex-col gap-gutter-xl">
+        <!-- Business Header Summary -->
+        <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Patel Plumbing &amp; Sanitary</h1>
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container">
+                  <span class="material-symbols-outlined text-[14px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+                  <span class="font-body text-label-sm" data-design-text-token="label-sm">Verified &amp; Fast Response</span>
+                </span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Plumbing Contractors · Sanitaryware Repair · Solar Water Heater Service</p>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-success text-on-success tabular-nums">
+                <span class="font-body text-title-md" data-design-text-token="title-md">4.8</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-body text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">312 Reviews</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Est. 2014</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm border-t border-light-outline-variant font-body text-body-sm text-light-on-surface-variant">
+            <span class="inline-flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">location_on</span>
+              <span>Shop 4, Crystal Arcade, Kalawad Road, Rajkot 360005</span>
+            </span>
+            <span class="inline-flex items-center gap-gutter-xs text-success font-semibold">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">schedule</span>
+              <span>Open 24 Hours · Replies in ~8 mins</span>
+            </span>
+          </div>
+        </section>
+
+        <!-- Services & Pricing List -->
+        <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-baseline justify-between">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Services &amp; Transparent Pricing</h2>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Inspection fee waived on repair</span>
+          </div>
+          <div class="divide-y divide-light-outline-variant">
+            <div class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+              <div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Tap, Mixer &amp; Angle Valve Replacement</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Includes leak test &amp; Teflon sealing (parts extra)</p>
+              </div>
+              <span class="font-mono text-mono-md text-light-on-surface font-semibold tabular-nums shrink-0">₹299</span>
+            </div>
+            <div class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+              <div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Concealed Flush Tank &amp; Cistern Repair</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Jaquar, Hindware &amp; Kohler flush mechanism servicing</p>
+              </div>
+              <span class="font-mono text-mono-md text-light-on-surface font-semibold tabular-nums shrink-0">₹549</span>
+            </div>
+            <div class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+              <div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Overhead Water Tank Cleaning (1000L)</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">High-pressure jet wash &amp; antibacterial rinse</p>
+              </div>
+              <span class="font-mono text-mono-md text-light-on-surface font-semibold tabular-nums shrink-0">₹799</span>
+            </div>
+            <div class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+              <div>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Complete Bathroom Sanitary Fitting</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">WC, wash basin, diverter, and shower set installation</p>
+              </div>
+              <span class="font-mono text-mono-md text-light-on-surface font-semibold tabular-nums shrink-0">₹2,499</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Amenities & Payment Modes -->
+        <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Amenities &amp; Highlights</h2>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-success" aria-hidden="true">qr_code_2</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">UPI / GPay Accepted</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-success" aria-hidden="true">verified_user</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">90-Day Work Warranty</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-success" aria-hidden="true">receipt_long</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">GST Invoice Available</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-success" aria-hidden="true">emergency</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">24x7 Emergency Visit</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-success" aria-hidden="true">credit_card</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Cards &amp; Cash</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-success" aria-hidden="true">engineering</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Background-Checked</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Map Embed Placeholder -->
+        <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Location &amp; Service Area</h2>
+            <button type="button" class="inline-flex items-center gap-1 font-body text-label-md text-light-primary hover:underline">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">directions</span>
+              <span>Open in Maps</span>
+            </button>
+          </div>
+          <div class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low p-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+            <div class="flex items-start gap-gutter-md">
+              <span class="w-11 h-11 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">location_on</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Crystal Arcade, Kalawad Road</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">400m from Indira Circle · Serves Kalawad Rd, University Rd, Raiya Rd</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">22.2856° N, 70.7712° E</span>
+              </div>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-sm text-light-on-surface shrink-0">Map Preview</span>
+          </div>
+        </section>
+
+        <!-- Q&A Section -->
+        <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Questions &amp; Answers</h2>
+          <div class="flex flex-col gap-gutter-md divide-y divide-light-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <p class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Q: Do you carry original Jaquar diverter cartridges?</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                <span class="font-semibold text-light-tertiary">Patel Plumbing (Owner):</span> Yes, we stock genuine Jaquar and Hindware cartridges in our service vans and provide a GST bill.
+              </p>
+            </div>
+            <div class="pt-gutter-md flex flex-col gap-gutter-xs">
+              <p class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Q: How fast can a plumber reach University Road for an urgent leak?</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                <span class="font-semibold text-light-tertiary">Patel Plumbing (Owner):</span> Usually within 25–35 minutes during daytime and under 45 minutes at night.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Verified Reviews Breakdown -->
+        <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Verified Reviews Breakdown</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-lg items-center pb-gutter-md border-b border-light-outline-variant">
+            <div class="sm:col-span-4 flex flex-col items-center justify-center p-gutter-md rounded-DEFAULT bg-light-surface-container-low">
+              <span class="font-headline text-display-lg text-light-on-surface tabular-nums" data-design-text-token="display-lg">4.8</span>
+              <span class="font-body text-label-md text-success" data-design-text-token="label-md">312 Verified Reviews</span>
+            </div>
+            <div class="sm:col-span-8 flex flex-col gap-gutter-xs tabular-nums">
+              <div class="flex items-center gap-gutter-sm text-body-sm">
+                <span class="w-8">5 ★</span>
+                <div class="flex-1 h-2 rounded-full bg-light-surface-container overflow-hidden"><div class="h-full bg-success w-4/5"></div></div>
+                <span class="w-10 text-right text-light-on-surface-variant">248</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm text-body-sm">
+                <span class="w-8">4 ★</span>
+                <div class="flex-1 h-2 rounded-full bg-light-surface-container overflow-hidden"><div class="h-full bg-success w-1/6"></div></div>
+                <span class="w-10 text-right text-light-on-surface-variant">49</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm text-body-sm">
+                <span class="w-8">3 ★</span>
+                <div class="flex-1 h-2 rounded-full bg-light-surface-container overflow-hidden"><div class="h-full bg-warning w-1/12"></div></div>
+                <span class="w-10 text-right text-light-on-surface-variant">11</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm text-body-sm">
+                <span class="w-8">1–2 ★</span>
+                <div class="flex-1 h-2 rounded-full bg-light-surface-container overflow-hidden"><div class="h-full bg-light-error w-[2%]"></div></div>
+                <span class="w-10 text-right text-light-on-surface-variant">4</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md divide-y divide-light-outline-variant">
+            <article class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Karan Jadeja · Kalawad Road</span>
+                <span class="px-2 py-0.5 rounded-sm bg-success text-on-success font-body text-label-sm tabular-nums">5.0 ★</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Fixed our concealed flush tank leak in 30 minutes without breaking tiles. Charged the exact ₹549 rate listed here.</p>
+            </article>
+            <article class="pt-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Neha Parmar · University Road</span>
+                <span class="px-2 py-0.5 rounded-sm bg-success text-on-success font-body text-label-sm tabular-nums">4.8 ★</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Responded on WhatsApp within 5 minutes for a Sunday morning pipe burst. Clean work and accepted GPay.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right Sticky Action Card (4 cols) -->
+      <aside class="lg:col-span-4 lg:sticky lg:top-20 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" onclick="this.querySelector(&#39;span:last-child&#39;).textContent=&#39;+91 98250 41820&#39;" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-DEFAULT bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Call Now</span>
+          </button>
+          <button type="button" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-DEFAULT bg-success text-on-success hover:opacity-95 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">WhatsApp</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <button type="button" class="inline-flex items-center justify-center gap-1 py-gutter-sm rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low font-body text-label-md text-light-on-surface hover:border-light-primary">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">directions</span>
+            <span>Directions</span>
+          </button>
+          <button type="button" onclick="this.classList.toggle(&#39;text-light-primary&#39;)" class="inline-flex items-center justify-center gap-1 py-gutter-sm rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low font-body text-label-md text-light-on-surface hover:border-light-primary">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">bookmark</span>
+            <span>Save</span>
+          </button>
+          <button type="button" class="inline-flex items-center justify-center gap-1 py-gutter-sm rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-low font-body text-label-md text-light-on-surface hover:border-light-primary">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">share</span>
+            <span>Share</span>
+          </button>
+        </div>
+
+        <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+          <div>
+            <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Send Direct Inquiry</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Goes only to Patel Plumbing — never shared with other vendors.</p>
+          </div>
+          <form onsubmit="event.preventDefault(); document.getElementById(&#39;inquiry-sent&#39;).hidden=false;" class="flex flex-col gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Your Name</span>
+              <input type="text" required placeholder="e.g. Aarav Mehta" class="rounded-DEFAULT border border-light-outline-variant px-gutter-md py-gutter-sm text-body-md focus:border-light-primary focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Mobile Number</span>
+              <input type="tel" required placeholder="+91 98250 XXXXX" class="rounded-DEFAULT border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md focus:border-light-primary focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Service Needed</span>
+              <select class="rounded-DEFAULT border border-light-outline-variant px-gutter-md py-gutter-sm text-body-md focus:border-light-primary focus:ring-light-primary">
+                <option>Tap / Valve Replacement (₹299)</option>
+                <option>Flush Tank Repair (₹549)</option>
+                <option>Water Tank Cleaning (₹799)</option>
+                <option>Full Bathroom Fitting (₹2,499)</option>
+              </select>
+            </label>
+            <button type="submit" class="mt-gutter-xs w-full py-gutter-sm rounded-DEFAULT bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">Request Callback</button>
+            <p id="inquiry-sent" hidden class="font-body text-body-sm text-success font-semibold">Inquiry sent! Expect a reply within 15 minutes.</p>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant mt-gutter-xl">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">LocalPulse</span>
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">· Rajkot Local Search &amp; Business Directory</span>
+      </div>
+      <div class="flex items-center gap-gutter-lg font-body text-body-sm text-light-on-surface-variant">
+        <a href="#about" class="hover:text-light-primary">About</a>
+        <a href="#list-business" class="hover:text-light-primary">List Your Business</a>
+        <a href="#verification" class="hover:text-light-primary">Verification Policy</a>
+        <a href="#support" class="hover:text-light-primary">Support</a>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>
